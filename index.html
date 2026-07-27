@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Premium Birthday Website</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Inter:wght@300;400;500;600&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+
+<body>
+    <div class="fixed-background"></div>
+
+    <div class="page-container">
+        <!-- Sticky Navbar -->
+        <nav class="navbar">
+            <div class="logo">For You <i class="fa-solid fa-heart" style="font-size:1rem;"></i></div>
+            <ul class="nav-links" id="nav-links">
+                <li><a href="#hero">Home</a></li>
+                <li><a href="#journey">Our Journey</a></li>
+                <li><a href="#gallery">Memories</a></li>
+                <li><a href="#reasons">Reasons</a></li>
+                <li><a href="#gifts">Surprises</a></li>
+            </ul>
+            <div class="nav-right">
+                <button class="btn primary-btn">Celebrate &rarr;</button>
+                <div class="mobile-menu-btn" id="mobile-menu-btn">
+                    <i class="fa-solid fa-bars"></i>
+                </div>
+            </div>
+        </nav>
+
+        <!-- 1. Hero Section -->
+        <section id="hero" class="hero left-aligned-hero">
+            <div class="hero-text-content">
+                <h1>Happy<br>Birthday<br><span class="hero-script">My Love</span> <i
+                        class="fa-regular fa-heart icon-accent"></i></h1>
+                <p>To the most beautiful part of my life, may this day bring you endless happiness, love, and all the
+                    things that make your heart smile.</p>
+                <button class="btn primary-btn solid-red-btn"><i class="fa-solid fa-heart"></i> For My Girl</button>
+            </div>
+        </section>
+
+        <!-- 2. Countdown Section -->
+        <section id="countdown" class="countdown-section">
+            <div class="countdown-overlay">
+                <div class="section-title-wrapper" style="margin-bottom: 20px;">
+                    <h2 class="section-title"
+                        style="margin-bottom: 0; color: #2a201c; line-height: 1.2; text-shadow: 0 0 10px rgba(255,255,255,0.8), 0 0 20px rgba(255,255,255,0.8);">
+                        The Celebration <br> <span class="hero-script"
+                            style="font-size: 2.8rem; color: #d16b76; display: inline-block; transform: none; margin-top: 5px; text-shadow: 0 0 10px rgba(255,255,255,0.8);">Begins
+                            In</span></h2>
+                </div>
+                <div class="countdown-container">
+                    <div class="countdown-box">
+                        <div class="countdown-num" id="days">19</div>
+                        <div class="countdown-label">Days</div>
+                    </div>
+                    <div class="countdown-box">
+                        <div class="countdown-num" id="hours">23</div>
+                        <div class="countdown-label">Hours</div>
+                    </div>
+                    <div class="countdown-box">
+                        <div class="countdown-num" id="minutes">55</div>
+                        <div class="countdown-label">Minutes</div>
+                    </div>
+                    <div class="countdown-box">
+                        <div class="countdown-num" id="seconds">19</div>
+                        <div class="countdown-label">Seconds</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 3. Our Journey -->
+        <section id="journey" class="journey-section">
+            <div class="polaroid-container left">
+                <div class="polaroid">
+                    <div class="tape tape-left"></div>
+                    <img src="assets/1.jpg" alt="Couple Memory Left">
+                </div>
+            </div>
+            
+            <div class="journey-content">
+                <div class="journey-header">
+                    <div class="line-decorator-thin" style="width: 40px; background-color: var(--text-dark);"></div>
+                    <h2 class="journey-title">Our Journey</h2>
+                    <div class="line-decorator-thin" style="width: 40px; background-color: var(--text-dark);"></div>
+                </div>
+                <div class="heart-icon">
+                    <i class="fa-regular fa-heart"></i>
+                </div>
+                <p>Every moment with you feels like a beautiful chapter of a story I never want to end.</p>
+                <a href="#gallery" class="btn outline-btn">Read Our Story &rarr;</a>
+            </div>
+
+            <div class="polaroid-container right">
+                <div class="polaroid">
+                    <div class="tape tape-right"></div>
+                    <img src="assets/gallery/14.jpg" alt="Couple Memory Right">
+                    <div class="floating-heart-img"><i class="fa-solid fa-heart"></i></div>
+                </div>
+            </div>
+        </section>
+
+
+        <!-- 5. Interactive Gallery Slider -->
+        <section id="gallery" class="glass-section" style="padding-left: 20px; padding-right: 20px;">
+            <div class="moments-header-container">
+                <div class="line-decorator-thin"></div>
+                <i class="fa-regular fa-heart moments-heart"></i>
+                <h2 class="moments-title">Moments Cherish</h2>
+                <i class="fa-regular fa-heart moments-heart"></i>
+                <div class="line-decorator-thin"></div>
+            </div>
+            
+            <div class="gallery-wrapper">
+                <button class="gallery-nav-btn left"
+                    onclick="document.getElementById('slider').scrollBy({left: -270, behavior: 'smooth'})"><i
+                        class="fa-solid fa-arrow-left"></i></button>
+                
+                <div class="gallery-slider" id="slider">
+                    <div class="gallery-item"><img
+                            src="assets/gallery/15.jpg"alt="Memory">
+                    </div>
+                    <div class="gallery-item"><img
+                            src="assets/gallery/7.jpg"alt="Memory">
+                    </div>
+                    <div class="gallery-item"><img
+                            src="assets/gallery/5.jpg"alt="Memory">
+                    </div>
+                    <div class="gallery-item"><img
+                            src="assets/gallery/3.jpg"alt="Memory">
+                    </div>
+                    <div class="gallery-item"><img
+                            src="assets/gallery/2.jpg"alt="Memory">
+                    </div>
+                    <div class="gallery-item"><img
+                            src="assets/gallery/10.jpg"alt="Memory">
+                    </div>
+                    <div class="gallery-item"><img
+                            src="assets/gallery/11.jpg"alt="Memory">
+                    </div>
+                    <div class="gallery-item"><img
+                            src="assets/gallery/12.jpg"alt="Memory">
+                    </div>
+                    <div class="gallery-item"><img
+                            src="assets/gallery/13.jpg"alt="Memory">
+                    </div>
+                    <div class="gallery-item"><img
+                            src="assets/gallery/14.jpg"alt="Memory">
+                    </div>
+                    <div class="gallery-item"><img
+                            src="assets/gallery/4.jpg"alt="Memory">
+                    </div>
+                    <div class="gallery-item"><img
+                            src="assets/gallery/16.jpg"alt="Memory">
+                    </div>
+                </div>
+
+                <button class="gallery-nav-btn right"
+                    onclick="document.getElementById('slider').scrollBy({left: 270, behavior: 'smooth'})"><i
+                        class="fa-solid fa-arrow-right"></i></button>
+            </div>
+        </section>
+
+        <!-- 6. Reasons I Love You -->
+        <section id="reasons" class="glass-section">
+            <h2 class="section-title">Little Reasons I Love You</h2>
+            <div class="reasons-grid">
+                <div class="reason-card">
+                    <div class="reason-icon">⭐</div>
+                    <h3>Your Smile</h3>
+                    <p>It lights up my entire day.</p>
+                    <div class="card-line"></div>
+                </div>
+                <div class="reason-card">
+                    <div class="reason-icon">❤️</div>
+                    <h3>Your Care</h3>
+                    <p>You always put others first.</p>
+                    <div class="card-line"></div>
+                </div>
+                <div class="reason-card">
+                    <div class="reason-icon">🌺</div>
+                    <h3>Your Heart</h3>
+                    <p>So kind, so pure, so beautiful.</p>
+                    <div class="card-line"></div>
+                </div>
+                <div class="reason-card">
+                    <div class="reason-icon">🎵</div>
+                    <h3>Our Vibes</h3>
+                    <p>Every song reminds me of us.</p>
+                    <div class="card-line"></div>
+                </div>
+                <div class="reason-card">
+                    <div class="reason-icon">♾️</div>
+                    <h3>Our Future</h3>
+                    <p>A lifetime is not enough.</p>
+                    <div class="card-line"></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 7. Surprise / Gift Section -->
+        <section id="gifts" class="glass-section anti-gravity">
+            <h2 class="section-title"><span class="section-subtitle">Just for you</span><br>A Little Surprise</h2>
+            <div class="gift-grid">
+                <div class="gift-card">
+                    <img src="https://images.unsplash.com/photo-1549465220-1a8b9238cd48?q=80&w=400" alt="Gift"
+                        class="gift-img">
+                    <h3>The Main Present</h3>
+                    <p style="font-size: 0.9rem; margin-bottom: 15px; color: var(--text-light);">Something you've wanted
+                        for a long time.</p>
+                    <button class="btn primary-btn" style="padding: 8px 20px; font-size: 0.8rem;">Open Later</button>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- 8. Birthday Wish Section -->
+        <section id="birthday-wish" class="birthday-wish-section">
+            <div class="wish-container">
+                <!-- Left: Text -->
+                <div class="wish-text-col">
+                    <h2 class="wish-title">My Birthday Wish<br>For You <i class="fa-regular fa-heart" style="font-size: 0.6em; color: #ff4b6b;"></i></h2>
+                    <div class="wish-underline"></div>
+                    <p>May this year bring you everything you deserve — love, peace, success, adventure, and all the dreams you've ever had.</p>
+                    <p>I'll always be here, cheering for you, loving you, today and always.</p>
+                    <div class="wish-signature">— Yours Always <span style="color: #ff4b6b;">❤️</span></div>
+                </div>
+
+                <!-- Right: Bouquet Image -->
+                <div class="wish-image-col">
+                    <img src="assets/gallery/12.jpg"alt="Bouquet" class="bouquet-img">
+                    <div class="favourite-person-card">
+                        To My<br>Favourite<br>Person <span style="color: #ff4b6b;">❤️</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Footer -->
+        <footer class="new-footer">
+            <div class="footer-line-container">
+                <div class="footer-line-thin"></div>
+                <p class="footer-text">Thank you for being the most beautiful part of my life. <span style="color: #ff4b6b; font-size: 1.2rem;">❤️</span></p>
+                <div class="footer-line-thin"></div>
+            </div>
+            <div class="socials">
+                <a href="#"><i class="fa-brands fa-instagram"></i></a>
+                <a href="#"><i class="fa-brands fa-pinterest"></i></a>
+                <a href="#"><i class="fa-regular fa-heart"></i></a>
+            </div>
+        </footer>
+    </div>
+
+    <!-- Floating Couple Image -->
+    <img src="assets/couple-perfect.png" id="floating-couple" alt="Floating Couple">
+
+    <!-- Audio Element & Floating Music Button -->
+    <audio id="bg-music" loop>
+        <source src="audio/bg-music.mp3" type="audio/mpeg">
+        Your browser does not support the audio element.
+    </audio>
+    <button id="music-btn" class="music-toggle-btn" aria-label="Toggle Music">
+        <i class="fa-solid fa-music"></i>
+    </button>
+
+
+    <script src="script.js"></script>
+</body>
+
+</html>
